@@ -6,6 +6,7 @@
 ### Install
     npm install @langchain/langgraph @langchain/core
     npm install @langchain-anthropic
+
 ### Example of ReAct agent.
 ```
 import { createReactAgent } from "@langchain/langgraph/prebuilt";
