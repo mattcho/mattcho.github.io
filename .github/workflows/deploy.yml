@@ -35,7 +35,7 @@ jobs:
           # 🔽 Set for your site type:
           # Project site → "/<REPO_NAME>/"
           # User/Org site → "/"
-          VITE_BASE: "/<REPO_NAME>/"
+          VITE_BASE: "/"
         run: npm run build
 
       # SPA refresh fix + disable Jekyll
