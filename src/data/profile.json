@@ -1,0 +1,20 @@
+{
+  "name": "Matt Cho",
+  "role": "Chief Technical Officer",
+  "location": "Seoul, KR (UTC+9)",
+  "headline": "CTO focused on platform architecture, ML systems, and high-velocity teams",
+  "bio": "Executive technology leader with 15+ years building and scaling platforms from seed to IPO. Deep expertise in cloud infrastructure, data systems, and organizational design. Passionate about creating developer-first cultures and sustainable technical excellence.",
+  "email": "hello@alexchen.dev",
+  "socials": {
+    "github": "https://github.com/alexchen",
+    "linkedin": "https://www.linkedin.com/in/alexchen/",
+    "x": "https://x.com/alexchen",
+    "goodreads": "https://www.goodreads.com/user/show/12345"
+  },
+  "stats": {
+    "yearsExperience": 15,
+    "teamsLed": 8,
+    "systemsShipped": 47,
+    "booksReadYTD": 24
+  }
+}

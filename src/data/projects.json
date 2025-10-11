@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "ml-inference-platform",
+    "title": "ML Inference Platform",
+    "role": "CTO",
+    "company": "HyperScale AI",
+    "period": { "start": "2022", "end": "2024" },
+    "summary": "Real-time ML inference platform processing 2B+ daily predictions with sub-100ms latency",
+    "highlights": [
+      "Architected edge-native inference system using Rust + gRPC",
+      "Achieved 99.99% uptime with automated failover and circuit breaking",
+      "Reduced infrastructure cost by $2.4M/year through ARM migration",
+      "Built observability stack: full request tracing, custom metrics, anomaly detection"
+    ],
+    "stack": ["Kubernetes", "Rust", "Python", "TensorFlow", "gRPC", "Prometheus", "Grafana"],
+    "tags": ["ml", "cloud", "platform"],
+    "metrics": [
+      { "name": "Latency (p99)", "value": "87ms" },
+      { "name": "Throughput", "value": "2B+ req/day" },
+      { "name": "Cost Reduction", "value": "43%" },
+      { "name": "Uptime", "value": "99.99%" }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "developer-platform",
+    "title": "Internal Developer Platform",
+    "role": "VP Engineering",
+    "company": "DataFlow Systems",
+    "period": { "start": "2020", "end": "2021" },
+    "summary": "Self-service platform enabling engineers to deploy services in under 10 minutes",
+    "highlights": [
+      "Built GitOps-based deployment system with preview environments",
+      "Created service templates reducing boilerplate by 80%",
+      "Integrated security scanning, cost tracking, and compliance checks",
+      "Improved deployment frequency from 2/week → 50+/day"
+    ],
+    "stack": ["Kubernetes", "ArgoCD", "Terraform", "Go", "React", "PostgreSQL"],
+    "tags": ["devtools", "platform", "cloud"],
+    "metrics": [
+      { "name": "Deploy Time", "value": "8 min" },
+      { "name": "Adoption", "value": "200+ devs" },
+      { "name": "Deploy Freq", "value": "50+/day" },
+      { "name": "MTTR", "value": "↓ 67%" }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "realtime-data-pipeline",
+    "title": "Real-Time Data Pipeline",
+    "role": "VP Engineering",
+    "company": "DataFlow Systems",
+    "period": { "start": "2019", "end": "2020" },
+    "summary": "Event-driven data platform processing 500K events/sec with exactly-once semantics",
+    "highlights": [
+      "Designed lambda architecture (batch + stream) for analytics",
+      "Implemented Change Data Capture for zero-downtime migrations",
+      "Built data quality framework with automated validation",
+      "Enabled real-time personalization across 10M+ users"
+    ],
+    "stack": ["Kafka", "Flink", "Spark", "S3", "Redshift", "Python", "Scala"],
+    "tags": ["data", "streaming", "platform"],
+    "metrics": [
+      { "name": "Events/sec", "value": "500K" },
+      { "name": "End-to-end Latency", "value": "< 200ms" },
+      { "name": "Data Quality", "value": "99.8%" },
+      { "name": "Storage Cost", "value": "↓ 35%" }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "microservices-migration",
+    "title": "Microservices Migration",
+    "role": "Head of Platform",
+    "company": "CloudOps Inc",
+    "period": { "start": "2016", "end": "2017" },
+    "summary": "Strangler pattern migration from monolith to 40+ microservices",
+    "highlights": [
+      "Implemented service mesh for observability and resilience",
+      "Created migration playbook adopted across organization",
+      "Zero customer-facing downtime during 18-month migration",
+      "Improved time-to-market by 3x for new features"
+    ],
+    "stack": ["Kubernetes", "Istio", "Java", "Go", "gRPC", "PostgreSQL"],
+    "tags": ["architecture", "cloud", "migration"],
+    "metrics": [
+      { "name": "Services", "value": "40+" },
+      { "name": "Migration Time", "value": "18 months" },
+      { "name": "Downtime", "value": "0 hours" },
+      { "name": "Feature Velocity", "value": "↑ 3x" }
+    ],
+    "featured": false
+  }
+]

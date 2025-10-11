@@ -1,0 +1,29 @@
+[
+  {
+    "category": "Leadership",
+    "skills": [
+      { "name": "Organizational Design", "level": 95 },
+      { "name": "Hiring & Talent", "level": 92 },
+      { "name": "Budget & Planning", "level": 88 },
+      { "name": "Stakeholder Management", "level": 90 }
+    ]
+  },
+  {
+    "category": "Architecture",
+    "skills": [
+      { "name": "Cloud Infrastructure", "level": 95 },
+      { "name": "Distributed Systems", "level": 93 },
+      { "name": "Data Engineering", "level": 90 },
+      { "name": "Security & Compliance", "level": 85 }
+    ]
+  },
+  {
+    "category": "Delivery",
+    "skills": [
+      { "name": "CI/CD & DevOps", "level": 92 },
+      { "name": "SRE & Observability", "level": 90 },
+      { "name": "Developer Experience", "level": 94 },
+      { "name": "Agile & Lean", "level": 88 }
+    ]
+  }
+]
